@@ -20,7 +20,7 @@ public class Conexion {
     public Connection conectar()
     {
         
-        String url = "jdbc:mysql://localhost/practica";
+        String url = "jdbc:mysql://localhost/madgym";
         String user = "root";
         String password = "";
         
@@ -28,7 +28,7 @@ public class Conexion {
         {
             Class.forName("com.mysql.cj.jdbc.Driver");
             con = DriverManager.getConnection(url, user, password);
-//            JOptionPane.showMessageDialog(null, "Conexion establecida correctamente");
+            JOptionPane.showMessageDialog(null, "Conexion establecida correctamente");
         }catch (Exception e){
             JOptionPane.showMessageDialog(null, e + "Error en la conexion");
         }

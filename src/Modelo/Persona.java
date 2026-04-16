@@ -8,17 +8,19 @@ package Modelo;
  *
  * @author ferby
  */
-public class Persona {
+public abstract class Persona {
     private int dni;
     private String Apellido;
     private String Nombre;
-    private int idDir;
+    private Direccion dir;
+    private TipoPersona tipo;
 
-    public Persona(int dni, String Apellido, String Nombre, int idDir) {
+    public Persona(int dni, String Apellido, String Nombre, Direccion dir, TipoPersona tipo) {
         this.dni = dni;
         this.Apellido = Apellido;
         this.Nombre = Nombre;
-        this.idDir = idDir;
+        this.dir = dir;
+        this.tipo = tipo;
     }
 
     
@@ -48,17 +50,17 @@ public class Persona {
         this.Nombre = Nombre;
     }
 
-    public int getIdDir() {
-        return idDir;
+    public Direccion getIdDir() {
+        return dir;
     }
 
-    public void setIdDir(int idDir) {
-        this.idDir = idDir;
+    public void setIdDir(Direccion dir) {
+        this.dir = dir;
     }
 
     @Override
     public String toString() {
-        return "Persona{" + "dni=" + dni + ", Apellido=" + Apellido + ", Nombre=" + Nombre + ", idDir=" + idDir + '}';
+        return "Persona{" + "dni=" + dni + ", Apellido=" + Apellido + ", Nombre=" + Nombre + ", idDir=" + dir + '}';
     }
     
     
